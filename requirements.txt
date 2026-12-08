@@ -1,0 +1,6 @@
+anthropic>=2.18.0
+voyageai>=0.6.0
+qdrant-client>=1.20.0
+mcp>=2.3.0
+streamlit>=1.68.0
+python-dotenv>=1.2.0
